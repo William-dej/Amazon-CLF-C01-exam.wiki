@@ -1,4 +1,4 @@
-# Embark on [Amazon CLF-C01 Success Voyage!](https://www.buddy4exam.com/amazon/clf-c01/free-questions)!
+# Embark on [Amazon CLF-C01 Success Voyage!](https://www.buddy4exam.com/amazon/clf-c01/free-questions)
 
 Imagine this: you're about to set sail on an exhilarating journey into the realm of cloud computing with the Amazon AWS Certified Cloud Practitioner (CLF-C01) exam. To ensure you're fully prepared for the big day, here's a savvy piece of advice: Immerse yourself in practice questions that perfectly mimic the real deal.
 
